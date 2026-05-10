@@ -1,0 +1,65 @@
+:root {
+	--bg: #f4f7fb;
+	--surface: #ffffff;
+	--text: #1e293b;
+	--muted: #64748b;
+	--accent: #0369a1;
+	--border: #dbe4ee;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	background: linear-gradient(180deg, #eef5ff 0%, #f8fafc 100%);
+	color: var(--text);
+}
+
+.container {
+	max-width: 900px;
+	margin: 2rem auto;
+	padding: 0 1rem 2rem;
+}
+
+.header h1 {
+	margin: 0;
+	font-size: 1.8rem;
+}
+
+.header p {
+	margin: 0.4rem 0 1.5rem;
+	color: var(--muted);
+}
+
+.status {
+	margin-bottom: 1rem;
+	color: var(--muted);
+}
+
+.documents {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.doc-card {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: 10px;
+	padding: 0.9rem 1rem;
+	box-shadow: 0 3px 8px rgba(15, 23, 42, 0.05);
+}
+
+.doc-id {
+	margin: 0;
+	font-size: 0.85rem;
+	color: var(--accent);
+	font-weight: 600;
+}
+
+.doc-text {
+	margin: 0.45rem 0 0;
+	line-height: 1.45;
+}
